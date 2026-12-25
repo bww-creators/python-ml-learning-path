@@ -73,14 +73,20 @@
 
 ## 环境准备（第①站第一天就装好）
 
-1. 安装 [Miniconda](https://docs.conda.io/en/latest/miniconda.html)，然后：
-   ```bash
-   conda create -n ml python=3.11 -y
-   conda activate ml
-   pip install jupyter numpy pandas matplotlib scikit-learn
-   ```
-2. 第④站开始时再装 PyTorch（按官网指引选 CPU/CUDA 版本），第⑤站再装 DeepChem——**不要第一天就装全家桶**，避免环境报错劝退。
-3. 没有 GPU 也完全够用：前四站 CPU 都能跑，DeepChem 入门教程提供 Colab 免费 GPU。
+**零基础默认方案：Anaconda Distribution（完整版）**——带图形界面，前三站所需包全部预装：
+
+1. 到 <https://www.anaconda.com/download> 下载 Windows 安装包，默认选项装完（约十几分钟，占几个 GB 磁盘）。
+2. 开始菜单打开 **Anaconda Navigator** → 在 Jupyter Notebook 卡片上点 **Launch**，浏览器打开后新建 notebook 即可写代码，全程不需要命令行。
+3. numpy、pandas、matplotlib、scikit-learn、Jupyter 均已预装，**①②③站直接用自带的 base 环境**，不要第一天就折腾建环境。
+4. 第④站再装 PyTorch（Navigator 里新建环境或按官网指引），第⑤站再装 DeepChem——**不要第一天就装全家桶**，避免环境报错劝退。
+5. 没有 GPU 也完全够用：前四站 CPU 都能跑，DeepChem 入门教程提供 Colab 免费 GPU。
+
+> 备选：如果你以后命令行熟练了、想要极简，可改用 [Miniconda](https://docs.conda.io/en/latest/miniconda.html)：
+> ```bash
+> conda create -n ml python=3.11 -y
+> conda activate ml
+> pip install jupyter numpy pandas matplotlib scikit-learn
+> ```
 
 ## 进度打卡
 
